@@ -365,6 +365,8 @@ Beware of Scams #3 - https://x.com/alephium/status/1856716333607526512
 
 ## Weekly Dev Updates
 
+🛠 Block by Block Dev Update 🧱 - Dec/4/26 - https://x.com/alephium/status/2128821623658824005
+
 🛠 Block by Block Dev Update 🧱 - Nov/13/26 - https://x.com/alephium/status/2121226575744303308
 
 🛠 Block by Block Dev Update 🧱 - Oct/30/26 - https://x.com/alephium/status/2116153150541312348
